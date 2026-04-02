@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Tela de login</title>
+  </head>
+  <body>
+    <main class="box-login">
+      <h1>Login</h1>
+      <p>Sistema de Autenticação</p>
+
+      <form action="#">
+        <div>
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" />
+        </div>
+        <div>
+          <label for="senha">Senha:</label>
+          <input type="password" id="senha" />
+        </div>
+        <div>
+          <input type="checkbox" id="termoDeUso" />
+          <label for="termoDeUso">Li e concordo os termos de uso</label>
+        </div>
+
+        <input type="submit" class="btn" onclick="logar()" value="Entrar" />
+      </form>
+    </main>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
